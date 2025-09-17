@@ -1,0 +1,369 @@
+body {
+    background: linear-gradient(135deg, #1a2233 0%, #23272f 100%);
+    color: #e0e6ed;
+    font-family: 'Poppins', Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    background: rgba(26,34,51,0.96);
+    box-shadow: 0 2px 16px rgba(26,34,51,0.18);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+}
+
+.logo {
+    color: #00bcd4;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.navbar {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    margin-left: auto;
+}
+
+.navbar a {
+    color: #e0e6ed;
+    transition: color 0.2s, background 0.2s;
+    padding: 8px 14px;
+    border-radius: 6px;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #00bcd4;
+    background: rgba(0,188,212,0.08);
+}
+
+
+.home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px 7% 0;
+    background: none;
+}
+
+.home-content h1 {
+    font-size: 54px;
+    color: #e0e6ed;
+}
+
+.home-content h3 {
+    font-size: 22px;
+    color: #00bcd4;
+    margin-bottom: 12px;
+}
+
+.home-content p {
+    font-size: 18px;
+    color: #b0b8c1;
+    margin-bottom: 28px;
+}
+
+.home-content .btn,
+.contact .btn {
+    display: inline-block;
+    padding: 12px 32px;
+    background: linear-gradient(90deg, #00bcd4 0%, #1976d2 100%);
+    color: #1a2233;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 4px 16px rgba(0,188,212,0.12);
+    transition: background 0.2s, color 0.2s;
+}
+
+.home-content .btn:hover,
+.contact .btn:hover {
+    background: linear-gradient(90deg, #1976d2 0%, #00bcd4 100%);
+    color: #fff;
+}
+
+.home-img img {
+    width: 320px;
+    border-radius: 30px;
+    box-shadow: 0 8px 32px rgba(0,188,212,0.12);
+    border: 4px solid #00bcd4;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(8px);
+}
+
+.about-box {
+    background: rgba(26,34,51,0.92);
+    border-radius: 18px;
+    box-shadow: 0 2px 16px rgba(0,188,212,0.10);
+    padding: 32px;
+    max-width: 700px;
+    margin: 0 auto;
+    color: #e0e6ed;
+    text-align: left;
+}
+
+.about-box p {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.about-box ul {
+    padding-left: 18px;
+}
+
+.about-box li {
+    margin-bottom: 8px;
+}
+
+
+section {
+    padding: 90px 7% 40px;
+    background: none;
+}
+
+.heading {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 48px;
+    color: #00bcd4;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.service-box,
+.project-box,
+.timeline-item,
+.contact form {
+    background: rgba(26,34,51,0.85);
+    border-radius: 18px;
+    box-shadow: 0 2px 16px rgba(0,188,212,0.10);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(0,188,212,0.08);
+    color: #e0e6ed;
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.service-box:hover,
+.project-box:hover,
+.timeline-item:hover {
+    box-shadow: 0 8px 32px rgba(0,188,212,0.18);
+    transform: translateY(-7px) scale(1.03);
+    border: 1px solid #00bcd4;
+}
+
+
+.service-box h3 {
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+
+.service-box {
+    text-align: center;
+}
+
+
+.project-box {
+    text-align: center;
+}
+
+.project-box h3 {
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+
+
+.service-box i,
+.project-box i {
+    color: #00bcd4;
+}
+
+.projects-container img {
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,188,212,0.10);
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact form {
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto 24px auto;
+    padding: 32px;
+    background: rgba(26,34,51,0.92);
+    border-radius: 18px;
+    box-shadow: 0 2px 16px rgba(0,188,212,0.10);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contact .input-box {
+    display: flex;
+    gap: 18px;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 14px;
+    border-radius: 8px;
+    border: 1px solid #00bcd4;
+    background: rgba(255,255,255,0.08);
+    color: #e0e6ed;
+    font-size: 16px;
+    margin-bottom: 0;
+    outline: none;
+    transition: border 0.2s;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+    border: 1.5px solid #1976d2;
+}
+
+.contact textarea {
+    resize: none;
+    min-height: 120px;
+}
+
+.contact .btn {
+    margin-top: 8px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.contact-social {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    margin-top: 18px;
+}
+
+.contact-social a {
+    font-size: 28px;
+    color: #00bcd4;
+    transition: color 0.2s;
+}
+
+.contact-social a:hover {
+    color: #1976d2;
+}
+
+@media (max-width: 600px) {
+    .contact form {
+        padding: 16px;
+    }
+    .contact .input-box {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+.footer {
+    background: linear-gradient(90deg, #1976d2 0%, #00bcd4 100%);
+    color: #1a2233;
+    border-top: none;
+    box-shadow: 0 -2px 16px rgba(0,188,212,0.10);
+}
+
+.footer .social-icons a {
+    color: #1a2233;
+    transition: color 0.2s;
+}
+
+.footer .social-icons a:hover {
+    color: #fff;
+}
+
+.footer ul li a {
+    color: #1a2233;
+}
+
+.footer ul li a:hover {
+    color: #fff;
+}
+
+.footer p {
+    color: #1a2233;
+}
+
+/* Responsive tweaks */
+@media (max-width: 900px) {
+    .home {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 120px;
+    }
+    .home-img img {
+        margin-top: 24px;
+    }
+    .services-container,
+    .projects-container {
+        flex-direction: column;
+        gap: 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 14px 4%;
+    }
+    section {
+        padding: 60px 4% 24px;
+    }
+    .heading {
+        font-size: 28px;
+    }
+    .home-content h1 {
+        font-size: 32px;
+    }
+    .home-img img {
+        width: 180px;
+    }
+    .timeline-item,
+    .service-box,
+    .project-box,
+    .contact form {
+        padding: 16px;
+    }
+    .footer {
+        padding: 16px;
+    }
+    .navbar {
+        position: absolute;
+        top: 60px;
+        right: -220px;
+        width: 180px;
+        background: rgba(26,34,51,0.98);
+        flex-direction: column;
+        text-align: center;
+        box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+        transition: right 0.3s;
+    }
+    .navbar.active {
+        right: 0;
+    }
+    .navbar a {
+        display: block;
+        margin: 16px 0;
+    }
+    #menu-icon {
+        display: block;
+    }
+    .contact .input-box {
+        flex-direction: column;
+        gap: 12px;
+        padding: 50px;
+    }
+}
